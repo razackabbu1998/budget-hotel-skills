@@ -1,0 +1,12 @@
+{
+  "name": "budget-hotel-skills",
+  "version": "1.0.0",
+  "description": "Free sample skill for small and budget hotel managers, written by a working hotel manager: handling OTA no-shows (guest calls, refund decision, reselling, marking)",
+  "author": {
+    "name": "razackabbu1998",
+    "url": "https://github.com/razackabbu1998"
+  },
+  "repository": "https://github.com/razackabbu1998/budget-hotel-skills",
+  "license": "MIT",
+  "keywords": ["hotel", "budget hotel", "guest house", "no-show", "booking.com", "agoda", "ota"]
+}

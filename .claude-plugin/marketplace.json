@@ -1,0 +1,11 @@
+{
+  "name": "budget-hotel-skills",
+  "owner": { "name": "razackabbu1998" },
+  "plugins": [
+    {
+      "name": "budget-hotel-skills",
+      "source": "./",
+      "description": "No-show handling for small and budget hotels"
+    }
+  ]
+}
